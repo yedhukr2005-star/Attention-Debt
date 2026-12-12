@@ -1,0 +1,9 @@
+# ATTENTION DEBT runtime dependencies
+# Tested on macOS (Apple Silicon) with Python 3.11.18.
+# MediaPipe pulls opencv-contrib-python; the explicit OpenCV pin matches it.
+mediapipe==1.3.0
+opencv-python==5.1.0.95
+numpy==2.4.6
+pandas==3.1.2
+streamlit==1.68.0
+plotly>=5.24

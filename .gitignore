@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/sessions/*
+!data/sessions/.gitkeep
+data/baselines/*
+!data/baselines/.gitkeep
+models/*.task
+data/*.jpg
